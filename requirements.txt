@@ -1,0 +1,15 @@
+# Monocular Collision Avoidance Robot — Python dependencies
+# Target platform: Raspberry Pi 4B running Raspberry Pi OS (64-bit), Python 3.11+
+#
+# Note: picamera2 and pigpio are Raspberry Pi-specific and are normally
+# pre-installed on Raspberry Pi OS. They will not install on Windows/macOS.
+
+numpy>=1.24
+opencv-python>=4.6
+flask>=2.2
+pigpio>=1.78
+picamera2>=0.3.12
+
+# MiDaS monocular depth (TensorFlow Lite runtime).
+# On Raspberry Pi (aarch64, Python 3.11+) install:
+ai-edge-litert>=1.0.1
